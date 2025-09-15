@@ -1,0 +1,31 @@
+{% extends 'pageturner/base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="form flex flex">
+        <form class="custom_form flex flex" method="POST" action="{% url 'pageturner:register' %}">
+            <h2 class="text-center mt-2 form_header">Register</h2>
+            {% csrf_token %}
+            <div class="form_field_container flex">
+                <label for="username">Username</label>
+                <input type="text" class="form-control" id="username" name="username" aria-describedby="usernameHelp" placeholder="Enter username" required>
+            </div>
+            <div class="form_field_container flex">
+                <label for="email">Email address</label>
+                <input type="email" class="form-control" id="email" name="email" aria-describedby="emailHelp" placeholder="Enter email" required>
+                <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+            </div>
+            <div class="form_field_container flex">
+                <label for="password1">Password</label>
+                <input type="password" class="form-control" id="password1" name="password1" placeholder="Password" required>
+            </div>
+            <div class="form_field_container flex">
+                <label for="password2">Confirm Password</label>
+                <input type="password" class="form-control" id="password2" name="password2" placeholder="Confirm Password" required>
+            </div>
+            <button type="submit"  class="btn form_btn flex">Submit</button>
+            <p class="form_help_text">Or click <a href="{% url 'pageturner:user_login' %}" _blank=True class="form_link">here</a> to login</p>
+        </form>
+        
+    </div>
+{% endblock %}

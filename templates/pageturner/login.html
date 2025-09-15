@@ -1,0 +1,22 @@
+
+{% extends 'pageturner/base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="form flex flex ">
+        <form method="POST" class="custom_form flex flex">
+            <h2 class="text-center mt-2 form_header">Login</h2>
+            {% csrf_token %}
+            <div class="form_field_container flex">
+                <label for="{{ form.username.id_for_label }}">{{ form.username.label }}</label>
+                {{ form.username }} 
+            </div>
+            <div class="form_field_container flex">
+                <label for="{{ form.password.id_for_label }}">{{ form.password.label }}</label>
+                {{ form.password }} 
+            </div>
+            <button type="submit" class="btn form_btn flex">Submit</button>
+            <p class="form_help_text">Or click <a href="{% url 'pageturner:register' %}" _blank=True class="form_link">here</a> to register</p>
+        </form>
+    </div>
+{% endblock %}

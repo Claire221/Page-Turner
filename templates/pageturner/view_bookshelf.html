@@ -1,0 +1,65 @@
+{% extends 'pageturner/base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="my-5 border text-center row">
+        <div class="col">
+            <h2>{{bookshelf.title}}</h2>
+            <p>
+                Bookshelf description:
+                {% if bookshelf.description %}
+                    {{bookshelf.description}}
+                {% else %}
+                    No Book Description Found
+                {% endif %}
+            </p>
+        </div>
+        <div class="d-flex justify-content-between align-items-center m-auto my-4">
+          <a href="{% url 'pageturner:delete_bookshelf' bookshelf.id %}" data-toggle="tooltip" data-placement="top" title="Delete Book" class="fa_icon">
+              <i class="fa-solid fa-trash"></i>
+          </a>
+          <a href="{% url 'pageturner:edit_bookshelf' bookshelf.id %}" data-toggle="tooltip" data-placement="top" title="Edit Bookshelf Details" class="fa_icon">
+              <i class="fa-solid fa-pen"></i>
+          </a>
+          <a href="{% url 'pageturner:view_bookshelf' bookshelf.id %}" challenge_data-toggle="tooltip" challenge_data-placement="top" title="View Bookshelf Details" class="fa_icon">
+              <i class="fa-solid fa-eye"></i>
+          </a>
+      </div>
+    <div>
+
+    <div>
+    <div class="my-5 mx-2 border text-center">
+      <h2>Books</h2>
+      <button type="button" class="btn btn-outline-primary my-2" style="width: 75%;">
+          <a href="{% url 'pageturner:add_book' %}">Add Book</a>
+      </button>
+      <div class="row my-2">
+          {% if books %}
+              {% for book in books %}
+                  <div class="col-md-3 mb-4">
+                      <div class="card mx-2 my-2" style="width: 18rem;">
+                          <div class="card-body">
+                          <h5 class="card-title">{{ book.title }}</h5>
+                          <h5 class="card-title">{{ book.author }}</h5>
+                          <h5 class="card-title">{{ book.release_date }}</h5>
+                              <div class="w-75 d-flex justify-content-between align-items-center m-auto my-2">
+                                  <a href="{% url 'pageturner:delete_book' book.id %}" challenge_data-toggle="tooltip" challenge_data-placement="top" title="Delete Book" class="fa_icon">
+                                      <i class="fa-solid fa-trash"></i>
+                                  </a>
+                                  <a href="{% url 'pageturner:edit_book' book.id %}" data-toggle="tooltip" data-placement="top" title="Edit Book Details" class="fa_icon">
+                                      <i class="fa-solid fa-pen"></i>
+                                  </a>
+                                  <a href="{% url 'pageturner:view_book' book.id %}" challenge_data-toggle="tooltip" challenge_data-placement="top" title="View Book Details" class="fa_icon">
+                                      <i class="fa-solid fa-eye"></i>
+                                  </a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              {% endfor %}
+          {% else %}
+              <p>You have no books</p>
+          {% endif %}
+      </div>
+    </div>
+{% endblock %}

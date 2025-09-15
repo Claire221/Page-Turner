@@ -1,0 +1,134 @@
+body {
+    background-color: #f1e5d8;
+}
+.container {
+    width: 100%;
+}
+
+.form_btn, .form,.form-group  {
+    margin: 1% auto;
+}
+
+/* Navbar styles */
+.custom_navbar {
+    background-color: #d4b79e;
+    box-shadow: 2px 0 5px 0 #ad9079;
+}
+
+/* global form styles */
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.custom_form, .form_field_container {
+    height: 95% !important;
+}
+
+.form{
+    height: 80vh !important;
+}
+
+.custom_form  {
+    width: 25%;
+    height: 60% !important;
+    padding: 2%;
+    margin: 2%;
+    border: 5px solid #D59275;
+    border-radius: 10px;
+    background-color: #fcf4ec;
+    box-shadow: 2px 2px 3px 3px #9e876d;
+}
+
+.form_field_container {
+    width: 90%;
+    border-radius: 5%;
+}
+
+.form_field_container label {
+    text-align: left !important;
+    font-size: 1.25rem;
+}
+
+.form_field_container flex input {
+    width: 90%;
+    border: solid 2px #D59275;
+    border-radius: 10px;
+}
+
+.form_btn {
+    font-size: 1.25rem;
+    width: 30%;
+    border: 2px  solid green;
+    margin-top: 2%;
+    border: 3px solid #D59275;
+    background-color: azure;
+}
+.form_btn:hover, .form_btn:focus {
+    border: 3px solid azure;
+    background-color: #D59275;
+}
+
+.form_help_text {
+    margin-top: 2%;
+}
+
+.form_header {
+    font-size: 2rem;
+    margin-bottom: 2%;
+}
+
+.fa_icon {
+    font-size: 1.5rem;
+}
+.fa_icon:hover, .fa_icon:focus {
+    color:red;
+    cursor: pointer;
+}
+
+
+/* Home page styles */
+
+.homepage_header {
+
+}
+
+.homepage_btn {
+
+}
+
+.homepage_section {
+    width: 100vw;
+    border: solid 2px #d4b79e;
+}
+
+.homepage_card_container {
+    height: 30vh;
+}
+
+.homepage_card {
+    border: solid 3px #d4b79e;
+    height: 90%;
+    width: 85%;
+}
+
+.challenge_card {
+    border: solid 3px #d4b79e;
+}
+
+.homepage_card_title_container {
+    height: 70%;
+}
+
+.homepage_card_body {
+    height: 90%;
+}
+
+.book_detail_container {
+    width: 90%;
+    border: solid 2px red;
+    margin: 0 auto;
+    flex-direction: row;
+}

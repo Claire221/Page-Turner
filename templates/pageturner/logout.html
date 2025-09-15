@@ -1,0 +1,9 @@
+{% extends 'pageturner/base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="container form flex flex">
+        <h2>You have been logged out</h2>
+        <p><a href="{% url 'pageturner:user_login' %}">Login again</a></p>
+    </div>
+{% endblock %}
